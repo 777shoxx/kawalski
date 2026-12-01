@@ -1,0 +1,3 @@
+# Majburiy kutubxona yo'q - faqat Python 3.9+ standart kutubxonasi.
+# Ixtiyoriy: DNS modulida NS/MX/TXT/SPF/DMARC uchun
+dnspython>=2.0

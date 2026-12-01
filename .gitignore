@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+kawalski_*.txt
+hisobot*.txt
+uzscan_hisobot.txt
+.venv/
+venv/
+.vscode/
+.idea/
